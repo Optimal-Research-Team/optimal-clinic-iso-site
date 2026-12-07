@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Optimal Health, Barrie: the clinic in miniature</title>
+    <meta name="description" content="An isometric model of the Optimal Health clinic in Barrie, running a simulated day." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#EFE8DC" />
+    <link rel="icon" href="./brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Castoro&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-BuhfD9LL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DNS8kqE2.css">
+  </head>
+  <body>
+    <div id="app" data-theme="day" data-state="loading">
+      <canvas id="view" aria-label="Isometric model of the clinic. Drag to turn it, use the arrow keys to move it, scroll to zoom, point at a room to read about it."></canvas>
+      <div class="veil" aria-hidden="true"></div>
+
+      <header class="brand">
+        <span class="logo" role="img" aria-label="Optimal Health"></span>
+        <span class="place">Barrie clinic</span>
+      </header>
+
+      <nav class="views" id="views" aria-label="View">
+        <button data-view="model" aria-pressed="true">Model</button>
+        <button data-view="sketch" aria-pressed="false">Sketch</button>
+      </nav>
+
+      <section class="clock" aria-live="off">
+        <div class="time"><span id="time">9:40</span><span id="ampm">am</span></div>
+        <p class="note" id="note">A simulated day. Not live clinic data.</p>
+      </section>
+
+      <aside class="ledger" id="ledger" aria-label="Rooms">
+        <div class="ledger-head"><h2>Rooms</h2><span id="inuse"></span></div>
+        <ul id="rooms"></ul>
+      </aside>
+
+      <footer class="deck">
+        <dl class="stats" id="stats"></dl>
+        <div class="transport">
+          <button class="icon" id="play" aria-label="Pause"></button>
+          <div class="timeline" id="timeline" role="slider" aria-label="Time of day" tabindex="0">
+            <svg id="arrivals" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <div class="track"><div class="fill" id="fill"></div><div class="open" id="open"></div></div>
+            <div class="head" id="head"></div>
+            <div class="hours" id="hours"></div>
+          </div>
+          <div class="speeds" id="speeds" role="group" aria-label="Speed"></div>
+        </div>
+        <div class="tools">
+          <button class="icon" id="rooms-toggle" aria-label="Rooms"></button>
+          <button class="icon" id="turn-left" aria-label="Turn the model to the left" data-tip="Turn left" data-key="Q"></button>
+          <button class="icon" id="turn-right" aria-label="Turn the model to the right" data-tip="Turn right" data-key="E"></button>
+          <button class="icon" id="reset" aria-label="Show the whole floor" data-tip="Whole floor" data-key="Esc"></button>
+        </div>
+      </footer>
+
+      <p class="hint" id="hint" data-on="0" aria-hidden="true"></p>
+
+      <svg class="leader" id="leader" aria-hidden="true">
+        <path id="leader-halo" pathLength="1" />
+        <path id="leader-line" pathLength="1" />
+        <circle id="leader-ring" r="10" />
+        <circle id="leader-dot" r="4.5" />
+      </svg>
+      <aside class="card" id="card" aria-live="polite">
+        <figure><img id="card-img" alt="" decoding="async" /></figure>
+        <div class="card-body">
+          <p class="card-kicker" id="card-kicker"></p>
+          <h3 id="card-name"></h3>
+          <p class="card-state" id="card-state"></p>
+          <ul id="card-list"></ul>
+        </div>
+      </aside>
+      <div class="loading" id="loading"><span class="logo"></span><span class="bar"><i></i></span></div>
+    </div>
+  </body>
+</html>

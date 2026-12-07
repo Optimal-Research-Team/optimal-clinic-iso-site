@@ -1,0 +1,64 @@
+{
+ "res": 4096,
+ "sky": {
+  "file": "lm_sky.webp",
+  "scale": 1.25,
+  "small": "lm_sky_2k.webp"
+ },
+ "lamp": {
+  "file": "lm_lamp.webp",
+  "scale": 2.6,
+  "small": "lm_lamp_2k.webp"
+ },
+ "ground": {
+  "rect": [
+   -9.0,
+   -7.5,
+   30.5,
+   16.5
+  ],
+  "z": -0.621,
+  "sky": "g_sky.webp",
+  "lamp": "g_lamp.webp",
+  "lampScale": 0.04328989237546921
+ },
+ "bounce": {
+  "files": [
+   "lm_bounce0.webp",
+   "lm_bounce1.webp",
+   "lm_bounce2.webp",
+   "lm_bounce3.webp",
+   "lm_bounce4.webp"
+  ],
+  "small": [
+   "lm_bounce0_s.webp",
+   "lm_bounce1_s.webp",
+   "lm_bounce2_s.webp",
+   "lm_bounce3_s.webp",
+   "lm_bounce4_s.webp"
+  ],
+  "keys": [
+   [
+    -30,
+    14.7
+   ],
+   [
+    -60,
+    34.2
+   ],
+   [
+    -90,
+    45.8
+   ],
+   [
+    -120,
+    32.4
+   ],
+   [
+    -150,
+    12.7
+   ]
+  ],
+  "scale": 0.41
+ }
+}
