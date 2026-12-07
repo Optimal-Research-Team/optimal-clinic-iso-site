@@ -6,8 +6,9 @@ The built viewer for the isometric model of the Optimal Health clinic in Barrie,
 
 It runs a simulated clinic day in the browser. Rooms light up and their doors close while they are in use, the
 sun crosses the floor, and the lamps take over at dusk. Small wooden figures walk the day: clinicians in green,
-admin in navy, patients in coral, switched on and off with **People** (top right, or the P key). Two views: a
-lit model and a green ink sketch.
+admin in navy, patients in coral, switched on and off with **People** (top right, or the P key). Point at one
+and a line over its head says who it is and what it is doing: a role and a few plain words, never a name. Two
+views: a lit model and a green ink sketch.
 
 **Nothing shown is real clinic data.** The day's bookings are invented and the page says "A simulated day. Not
 live clinic data." at all times. The figures stand for nobody: they have no faces and no names, and each is
