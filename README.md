@@ -5,15 +5,19 @@ The built viewer for the isometric model of the Optimal Health clinic in Barrie,
 **https://optimal-research-team.github.io/optimal-clinic-iso-site/**
 
 It runs a simulated clinic day in the browser. Rooms light up and their doors close while they are in use, the
-sun crosses the floor, and the lamps take over at dusk. Two views: a lit model and a green ink sketch.
+sun crosses the floor, and the lamps take over at dusk. Small wooden figures walk the day: clinicians in green,
+admin in navy, patients in coral, switched on and off with **People** (top right, or the P key). Two views: a
+lit model and a green ink sketch.
 
-**Nothing shown is real clinic data.** The day's bookings are invented, the page says "A simulated day. Not live
-clinic data." at all times, and there are no people in the model.
+**Nothing shown is real clinic data.** The day's bookings are invented and the page says "A simulated day. Not
+live clinic data." at all times. The figures stand for nobody: they have no faces and no names, and each is
+placed by the invented bookings.
 
 ## Options
 
 Add to the address: `?t=16:30` start time, `?speed=4`, `?paused=1`, `?view=model|sketch`, `?quality=low|high`,
-`?intro=0` (no arrival animation), `?embed=1` (a bare band for a web page).
+`?intro=0` (no arrival animation), `?people=0|1` (the figures off or on), `?embed=1` (a bare band for a web
+page; the figures are off there unless asked for).
 
 ```html
 <iframe src="https://optimal-research-team.github.io/optimal-clinic-iso-site/?embed=1&t=16:20"

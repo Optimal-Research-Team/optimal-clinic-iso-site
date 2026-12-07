@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Castoro&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-BuhfD9LL.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DNS8kqE2.css">
+    <script type="module" crossorigin src="./assets/index-D2A8EmHe.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BpdvIQv6.css">
   </head>
   <body>
     <div id="app" data-theme="day" data-state="loading">
@@ -27,11 +27,13 @@
       <nav class="views" id="views" aria-label="View">
         <button data-view="model" aria-pressed="true">Model</button>
         <button data-view="sketch" aria-pressed="false">Sketch</button>
+        <button id="people" class="people" aria-pressed="false" aria-label="Show the people of the simulated day">People</button>
       </nav>
 
       <section class="clock" aria-live="off">
         <div class="time"><span id="time">9:40</span><span id="ampm">am</span></div>
         <p class="note" id="note">A simulated day. Not live clinic data.</p>
+        <p class="cast" id="cast" data-on="0" aria-live="off"></p>
       </section>
 
       <aside class="ledger" id="ledger" aria-label="Rooms">
