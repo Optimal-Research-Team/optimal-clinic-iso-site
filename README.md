@@ -5,8 +5,9 @@ The built viewer for the isometric model of the Optimal Health clinic in Barrie,
 **https://optimal-research-team.github.io/optimal-clinic-iso-site/**
 
 It runs a simulated clinic day in the browser. Rooms light up and their doors close while they are in use, the
-sun crosses the floor, and the lamps take over at dusk. Small wooden figures walk the day: clinicians in green,
-admin in navy, patients in coral, switched on and off with **People** (top right, or the P key). Point at one
+sun crosses the floor, and the lamps take over at dusk. Small figures with arms, legs and hair walk the day:
+clinicians in green, admin in navy, patients in coral, switched on and off with **People** (top right, or the
+P key). Seated ones lean in to type, sit back and look round. Point at one
 and a line over its head says who it is and what it is doing: a role and a few plain words, never a name. Two
 views: a lit model and a green ink sketch.
 

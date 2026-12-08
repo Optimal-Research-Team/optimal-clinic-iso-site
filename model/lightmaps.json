@@ -1,14 +1,22 @@
 {
  "res": 4096,
  "sky": {
-  "file": "lm_sky.webp",
   "scale": 1.25,
-  "small": "lm_sky_2k.webp"
+  "light": "lm_sky_l.webp",
+  "hue": "lm_sky_c.webp",
+  "small": {
+   "light": "lm_sky_l_s.webp",
+   "hue": "lm_sky_c_s.webp"
+  }
  },
  "lamp": {
-  "file": "lm_lamp.webp",
   "scale": 2.6,
-  "small": "lm_lamp_2k.webp"
+  "light": "lm_lamp_l.webp",
+  "hue": "lm_lamp_c.webp",
+  "small": {
+   "light": "lm_lamp_l_s.webp",
+   "hue": "lm_lamp_c_s.webp"
+  }
  },
  "ground": {
   "rect": [
