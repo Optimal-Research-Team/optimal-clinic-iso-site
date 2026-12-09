@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Castoro&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-D7P-el19.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BoTtvN9l.css">
+    <script type="module" crossorigin src="./assets/index-DyImw8dk.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-UHxg8n9E.css">
   </head>
   <body>
     <div id="app" data-theme="day" data-state="loading">
@@ -54,12 +54,24 @@
           <div class="speeds" id="speeds" role="group" aria-label="Speed"></div>
         </div>
         <div class="tools">
+          <div class="pad" id="pad" role="group" aria-label="Move the model">
+            <button data-move="ArrowUp" aria-label="Move the model up"></button>
+            <button data-move="ArrowLeft" aria-label="Move the model left"></button>
+            <button data-move="ArrowDown" aria-label="Move the model down"></button>
+            <button data-move="ArrowRight" aria-label="Move the model right"></button>
+          </div>
           <button class="icon" id="rooms-toggle" aria-label="Rooms"></button>
           <button class="icon" id="turn-left" aria-label="Turn the model to the left" data-tip="Turn left" data-key="Q"></button>
           <button class="icon" id="turn-right" aria-label="Turn the model to the right" data-tip="Turn right" data-key="E"></button>
           <button class="icon" id="reset" aria-label="Show the whole floor" data-tip="Whole floor" data-key="Esc"></button>
+          <button class="icon" id="keys-toggle" aria-label="Controls and keyboard shortcuts" aria-expanded="false" aria-controls="keys" data-tip="Controls" data-key="?"></button>
         </div>
       </footer>
+
+      <aside class="keys" id="keys" aria-label="Controls" aria-hidden="true">
+        <div class="ledger-head"><h2>Controls</h2><span id="keys-kind"></span></div>
+        <ul id="keys-list"></ul>
+      </aside>
 
       <p class="hint" id="hint" data-on="0" aria-hidden="true"></p>
       <p class="who" id="who" data-on="0" aria-hidden="true"><i></i><b></b><span></span></p>
