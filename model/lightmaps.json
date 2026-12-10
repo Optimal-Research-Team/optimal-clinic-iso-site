@@ -28,7 +28,7 @@
   "z": -0.621,
   "sky": "g_sky.webp",
   "lamp": "g_lamp.webp",
-  "lampScale": 0.04362804442644119
+  "lampScale": 0.04348306357860565
  },
  "bounce": {
   "files": [
@@ -67,6 +67,6 @@
     12.7
    ]
   ],
-  "scale": 0.409
+  "scale": 0.398
  }
 }
