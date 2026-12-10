@@ -11,12 +11,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Castoro&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CfulVvdd.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-E4RfUc3l.css">
+    <script type="module" crossorigin src="./assets/index-Dbt0kxqu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DGdmgQDk.css">
   </head>
   <body>
     <div id="app" data-theme="day" data-state="loading">
       <canvas id="view" aria-label="Isometric model of the clinic. Drag to turn it, use the arrow keys to move it, scroll to zoom, point at a room to read about it."></canvas>
+      <div class="pops" id="pops" aria-hidden="true"></div>
       <div class="veil" aria-hidden="true"></div>
 
       <header class="brand">
@@ -28,6 +29,7 @@
         <button data-view="model" aria-pressed="true">Model</button>
         <button data-view="sketch" aria-pressed="false">Sketch</button>
         <button id="people" class="people" aria-pressed="false" aria-label="Show the people of the simulated day">People</button>
+        <button id="events" aria-pressed="false" aria-label="Say what happens through the simulated day, as it happens">Events</button>
       </nav>
 
       <section class="clock" aria-live="off">
