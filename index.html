@@ -11,8 +11,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Castoro&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-Dbt0kxqu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DGdmgQDk.css">
+    <script type="module" crossorigin src="./assets/index-Cvwng0_S.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bk5a8O-o.css">
   </head>
   <body>
     <div id="app" data-theme="day" data-state="loading">
@@ -26,10 +26,14 @@
       </header>
 
       <nav class="views" id="views" aria-label="View">
-        <button data-view="model" aria-pressed="true">Model</button>
-        <button data-view="sketch" aria-pressed="false">Sketch</button>
-        <button id="people" class="people" aria-pressed="false" aria-label="Show the people of the simulated day">People</button>
-        <button id="events" aria-pressed="false" aria-label="Say what happens through the simulated day, as it happens">Events</button>
+        <div class="seg" id="look" role="group" aria-label="Look">
+          <button data-view="model" aria-pressed="true">Model</button>
+          <button data-view="sketch" aria-pressed="false">Sketch</button>
+        </div>
+        <div class="switches" role="group" aria-label="Show">
+          <button id="people" class="switch" aria-pressed="false" aria-label="Show the people of the simulated day"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.1" r="2.6"/><path d="M3.3 13.7a4.7 4.7 0 0 1 9.4 0"/></svg><span>People</span><i></i></button>
+          <button id="events" class="switch" aria-pressed="false" aria-label="Say what happens through the simulated day, as it happens"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.7 3.6h10.6v6.6H7.6l-3 2.6v-2.6H2.7z"/><path d="M5.7 7l1.5 1.4 3-3"/></svg><span>Events</span><i></i></button>
+        </div>
       </nav>
 
       <section class="clock" aria-live="off">
@@ -53,7 +57,7 @@
             <div class="head" id="head"></div>
             <div class="hours" id="hours"></div>
           </div>
-          <div class="speeds" id="speeds" role="group" aria-label="Speed"></div>
+          <div class="speeds seg" id="speeds" role="group" aria-label="Speed"></div>
         </div>
         <div class="tools">
           <div class="pad" id="pad" role="group" aria-label="Move the model">
@@ -62,11 +66,14 @@
             <button data-move="ArrowDown" aria-label="Move the model down"></button>
             <button data-move="ArrowRight" aria-label="Move the model right"></button>
           </div>
-          <button class="icon" id="rooms-toggle" aria-label="Rooms"></button>
-          <button class="icon" id="turn-left" aria-label="Turn the model to the left" data-tip="Turn left" data-key="Q"></button>
-          <button class="icon" id="turn-right" aria-label="Turn the model to the right" data-tip="Turn right" data-key="E"></button>
-          <button class="icon" id="reset" aria-label="Show the whole floor" data-tip="Whole floor" data-key="Esc"></button>
-          <button class="icon" id="keys-toggle" aria-label="Controls and keyboard shortcuts" aria-expanded="false" aria-controls="keys" data-tip="Controls" data-key="?"></button>
+          <div class="bar" role="group" aria-label="Camera">
+            <button class="icon" id="rooms-toggle" aria-label="Rooms"></button>
+            <button class="icon" id="turn-left" aria-label="Turn the model to the left" data-tip="Turn left" data-key="Q"></button>
+            <button class="icon" id="turn-right" aria-label="Turn the model to the right" data-tip="Turn right" data-key="E"></button>
+            <button class="icon" id="reset" aria-label="Show the whole floor" data-tip="Whole floor" data-key="Esc"></button>
+            <i class="sep" aria-hidden="true"></i>
+            <button class="icon" id="keys-toggle" aria-label="Controls and keyboard shortcuts" aria-expanded="false" aria-controls="keys" data-tip="Controls" data-key="?"></button>
+          </div>
         </div>
       </footer>
 
