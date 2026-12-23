@@ -171,16 +171,16 @@
  ],
  "light": {
   "lamp": {
-   "scale": 4.5234,
+   "scale": 4.7734,
    "base": "in_lamp.webp",
    "tall": "tl_lamp.webp",
    "baseSmall": "in_lamp_s.webp",
    "tallSmall": "tl_lamp_s.webp",
    "probe": "probe_lamp.webp",
-   "probeScale": 2.5418
+   "probeScale": 2.5638
   },
   "day": {
-   "scale": 0.9917,
+   "scale": 0.9888,
    "base": "in_day.webp",
    "tall": "tl_day.webp",
    "baseSmall": "in_day_s.webp",
@@ -189,7 +189,7 @@
    "probeScale": 0.5232
   },
   "sun": {
-   "scale": 0.3121,
+   "scale": 0.3094,
    "base": "in_sun.webp",
    "tall": "tl_sun.webp",
    "baseSmall": "in_sun_s.webp",
