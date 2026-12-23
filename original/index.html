@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Optimal Health, Barrie: the clinic in miniature</title>
+    <meta name="description" content="An isometric model of the Optimal Health clinic in Barrie, running a simulated day." />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#EFE8DC" />
+    <link rel="icon" href="./brand/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Castoro&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="./assets/index-BG0rddEM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CbvlNKpN.css">
+  </head>
+  <body>
+    <div id="app" data-theme="day" data-state="loading">
+      <canvas id="view" aria-label="Isometric model of the clinic. Drag to turn it, use the arrow keys to move it, scroll to zoom, point at a room to read about it."></canvas>
+      <div class="pops" id="pops" aria-hidden="true"></div>
+      <div class="veil" aria-hidden="true"></div>
+
+      <header class="brand">
+        <span class="logo" role="img" aria-label="Optimal Health"></span>
+        <span class="place">Barrie clinic</span>
+      </header>
+
+      <nav class="views" id="views" aria-label="View">
+        <div class="seg" id="look" role="group" aria-label="Look">
+          <button data-view="model" aria-pressed="true">Model</button>
+          <button data-view="sketch" aria-pressed="false">Sketch</button>
+        </div>
+        <div class="switches" role="group" aria-label="Show">
+          <button id="people" class="switch" aria-pressed="false" aria-label="Show the people of the simulated day"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.1" r="2.6"/><path d="M3.3 13.7a4.7 4.7 0 0 1 9.4 0"/></svg><span>People</span><i></i></button>
+          <button id="events" class="switch" aria-pressed="false" aria-label="Say what happens through the simulated day, as it happens"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.7 3.6h10.6v6.6H7.6l-3 2.6v-2.6H2.7z"/><path d="M5.7 7l1.5 1.4 3-3"/></svg><span>Events</span><i></i></button>
+        </div>
+      </nav>
+
+      <section class="clock" aria-live="off">
+        <div class="time"><span id="time">9:40</span><span id="ampm">am</span></div>
+        <p class="note" id="note">A simulated day. Not live clinic data.</p>
+        <p class="cast" id="cast" data-on="0" aria-live="off"></p>
+      </section>
+
+      <aside class="ledger" id="ledger" aria-label="Rooms">
+        <div class="ledger-head"><h2>Rooms</h2><span id="inuse"></span></div>
+        <ul id="rooms"></ul>
+      </aside>
+
+      <footer class="deck">
+        <dl class="stats" id="stats"></dl>
+        <div class="transport">
+          <button class="icon" id="play" aria-label="Pause"></button>
+          <div class="timeline" id="timeline" role="slider" aria-label="Time of day" tabindex="0">
+            <svg id="arrivals" preserveAspectRatio="none" aria-hidden="true"></svg>
+            <div class="track"><div class="fill" id="fill"></div><div class="open" id="open"></div></div>
+            <div class="head" id="head"></div>
+            <div class="hours" id="hours"></div>
+          </div>
+          <div class="speeds seg" id="speeds" role="group" aria-label="Speed"></div>
+        </div>
+        <div class="tools">
+          <div class="pad" id="pad" role="group" aria-label="Move the model">
+            <button data-move="ArrowUp" aria-label="Move the model up"></button>
+            <button data-move="ArrowLeft" aria-label="Move the model left"></button>
+            <button data-move="ArrowDown" aria-label="Move the model down"></button>
+            <button data-move="ArrowRight" aria-label="Move the model right"></button>
+          </div>
+          <div class="cam" role="group" aria-label="Camera">
+            <button class="icon" id="rooms-toggle" aria-label="Rooms"></button>
+            <button class="icon" id="turn-left" aria-label="Turn the model to the left" data-tip="Turn left" data-key="Q"></button>
+            <button class="icon" id="turn-right" aria-label="Turn the model to the right" data-tip="Turn right" data-key="E"></button>
+            <button class="icon" id="reset" aria-label="Show the whole floor" data-tip="Whole floor" data-key="Esc"></button>
+            <i class="sep" aria-hidden="true"></i>
+            <button class="icon" id="keys-toggle" aria-label="Controls and keyboard shortcuts" aria-expanded="false" aria-controls="keys" data-tip="Controls" data-key="?"></button>
+          </div>
+        </div>
+      </footer>
+
+      <aside class="keys" id="keys" aria-label="Controls" aria-hidden="true">
+        <div class="ledger-head"><h2>Controls</h2><span id="keys-kind"></span></div>
+        <ul id="keys-list"></ul>
+      </aside>
+
+      <p class="hint" id="hint" data-on="0" aria-hidden="true"></p>
+      <p class="pa" id="pa" data-on="0" aria-live="polite"><i aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M2.5 6.2h2.2L8.8 3v10L4.7 9.8H2.5zM11 5.6a3.4 3.4 0 0 1 0 4.8M12.8 3.9a5.8 5.8 0 0 1 0 8.2"/></svg></i><span></span></p>
+      <p class="who" id="who" data-on="0" aria-hidden="true"><i></i><b></b><span></span></p>
+
+      <svg class="leader" id="leader" aria-hidden="true">
+        <path id="leader-halo" pathLength="1" />
+        <path id="leader-line" pathLength="1" />
+        <circle id="leader-ring" r="10" />
+        <circle id="leader-dot" r="4.5" />
+      </svg>
+      <aside class="card" id="card" aria-live="polite">
+        <figure><img id="card-img" alt="" decoding="async" /></figure>
+        <div class="card-body">
+          <p class="card-kicker" id="card-kicker"></p>
+          <h3 id="card-name"></h3>
+          <p class="card-state" id="card-state"></p>
+          <p class="card-within" id="card-within"></p>
+          <ul id="card-list"></ul>
+        </div>
+      </aside>
+      <div class="loading" id="loading"><span class="logo"></span><span class="bar"><i></i></span></div>
+    </div>
+  </body>
+</html>

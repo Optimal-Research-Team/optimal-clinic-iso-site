@@ -1,0 +1,79 @@
+{
+ "res": 4096,
+ "sky": {
+  "scale": 1.25,
+  "light": "lm_sky_l.webp",
+  "hue": "lm_sky_c.webp",
+  "small": {
+   "light": "lm_sky_l_s.webp",
+   "hue": "lm_sky_c_s.webp"
+  }
+ },
+ "lamp": {
+  "scale": 2.6,
+  "light": "lm_lamp_l.webp",
+  "hue": "lm_lamp_c.webp",
+  "small": {
+   "light": "lm_lamp_l_s.webp",
+   "hue": "lm_lamp_c_s.webp"
+  }
+ },
+ "ground": {
+  "rect": [
+   -9.0,
+   -7.5,
+   30.5,
+   16.5
+  ],
+  "z": -0.621,
+  "sky": "g_sky.webp",
+  "lamp": "g_lamp.webp",
+  "lampScale": 0.07876507937908173
+ },
+ "bounce": {
+  "files": [
+   "lm_bounce0.webp",
+   "lm_bounce1.webp",
+   "lm_bounce2.webp",
+   "lm_bounce3.webp",
+   "lm_bounce4.webp"
+  ],
+  "small": [
+   "lm_bounce0_s.webp",
+   "lm_bounce1_s.webp",
+   "lm_bounce2_s.webp",
+   "lm_bounce3_s.webp",
+   "lm_bounce4_s.webp"
+  ],
+  "keys": [
+   [
+    -30,
+    14.7
+   ],
+   [
+    -60,
+    34.2
+   ],
+   [
+    -90,
+    45.8
+   ],
+   [
+    -120,
+    32.4
+   ],
+   [
+    -150,
+    12.7
+   ]
+  ],
+  "scale": 0.337
+ },
+ "leaf": {
+  "sky": 1.6,
+  "lamp": 6.0,
+  "bounce": 1.0,
+  "mid": 1.394,
+  "knee": 3.2
+ }
+}
