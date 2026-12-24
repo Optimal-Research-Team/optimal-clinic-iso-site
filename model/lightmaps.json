@@ -45,6 +45,8 @@
    "lm_bounce3_s.webp",
    "lm_bounce4_s.webp"
   ],
+  "hue": "lm_bounce_c.webp",
+  "hueSmall": "lm_bounce_c_s.webp",
   "keys": [
    [
     -30,

@@ -931,18 +931,26 @@
   "lamp": {
    "scale": 4.7656,
    "base": "in_lamp.webp",
+   "baseHue": "in_lamp_c.webp",
    "tall": "tl_lamp.webp",
+   "tallHue": "tl_lamp_c.webp",
    "baseSmall": "in_lamp_s.webp",
+   "baseSmallHue": "in_lamp_s_c.webp",
    "tallSmall": "tl_lamp_s.webp",
+   "tallSmallHue": "tl_lamp_s_c.webp",
    "probe": "probe_lamp.webp",
    "probeScale": 2.5656
   },
   "day": {
    "scale": 0.9126,
    "base": "in_day.webp",
+   "baseHue": "in_day_c.webp",
    "tall": "tl_day.webp",
+   "tallHue": "tl_day_c.webp",
    "baseSmall": "in_day_s.webp",
+   "baseSmallHue": "in_day_s_c.webp",
    "tallSmall": "tl_day_s.webp",
+   "tallSmallHue": "tl_day_s_c.webp",
    "probe": "probe_day.webp",
    "probeScale": 0.5174
   },
